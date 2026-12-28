@@ -48,10 +48,12 @@ internal sealed class SettingsWindow : Window
             new SettingsTabGeneral(),
             new SettingsTabLook(),
             new SettingsTabAutoUpdates(),
+            new SettingsTabAudio(),
             new SettingsTabDtr(),
+            new SettingsTabTooltips(),
             new SettingsTabBadge(),
             new SettingsTabExperimental(),
-            new SettingsTabAbout()
+            new SettingsTabAbout(),
         ];
     }
 
